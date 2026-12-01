@@ -86,7 +86,7 @@ final class ClientTest extends TestCase
         self::assertSame('austen', $params['q']);
         self::assertSame('Jane Austen', $params['author']);
         self::assertSame(2, (int) $params['page']);
-        self::assertSame(25, (int) $params['page_size']);
+        self::assertSame(25, (int) $params['limit']);
     }
 
     public function testIdentifiedClientIncludesContactEmailInUserAgent(): void
