@@ -91,6 +91,7 @@ final class Client
                     throw new ApiException(200, 'Response was not valid JSON', $url, $response->body);
                 }
 
+                $data['page_size'] = $query->get('limit');
                 return SearchResult::fromSearchJson($data);
             }
 

@@ -89,7 +89,7 @@ final class SearchQuery
 
     public function pageSize(int $size): self
     {
-        return $this->set('page_size', $size);
+        return $this->set('limit', $size);
     }
 
     public function limit(int $limit): self
@@ -121,5 +121,10 @@ final class SearchQuery
         $this->params[$key] = $value;
 
         return $this;
+    }
+
+    public function get(string $key): ?string
+    {
+        return $this->params[$key] ?? null;
     }
 }

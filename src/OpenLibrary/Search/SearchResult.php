@@ -41,7 +41,8 @@ final class SearchResult implements \Countable, \IteratorAggregate
 
     public function page(): int
     {
-        return (int) ($this->data['page'] ?? 1);
+        $start = ($this->data['start'] ?? 0) + $this->pageSize();
+        return $start / $this->pageSize();
     }
 
     public function pageSize(): int
