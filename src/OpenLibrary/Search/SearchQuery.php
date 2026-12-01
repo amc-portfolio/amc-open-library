@@ -123,7 +123,7 @@ final class SearchQuery
         return $this;
     }
 
-    public function get(string $key): ?string
+    public function get(string $key): mixed
     {
         return $this->params[$key] ?? null;
     }
